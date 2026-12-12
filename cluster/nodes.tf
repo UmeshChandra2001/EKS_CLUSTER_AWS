@@ -33,7 +33,7 @@ resource "aws_eks_node_group" "eks_node_group_2" {
   }
 
   launch_template {
-    id      = aws_launch_template.eks_launch_template.id
+    id      = aws_launch_template.node_launch_template.id
     version = "$Latest"
   }
 
